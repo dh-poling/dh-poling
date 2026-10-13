@@ -3,7 +3,7 @@
   
 [![GitHub Streak](https://streak-stats.demolab.com?user=darlapoling)](https://git.io/streak-stats)
 
-**Background:**
+**My Background:**
 - B.S. in Statistics, Minor in Mathematics
 - 3 Associate's degrees (including Computer Science) completed alongside my high school graduation
 - Hands-on experience with production data, healthcare data, and experimental design
