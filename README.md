@@ -1,7 +1,7 @@
 # Hi, I'm Darla!
 [![My Skills](https://skillicons.dev/icons?i=r,py,matlab,java,latex,azure,git,github)](https://skillicons.dev)
   
-[![GitHub Streak](https://streak-stats.demolab.com?user=darlapoling)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=dh-poling)](https://git.io/streak-stats)
 
 **My Background:**
 - B.S. in Statistics, Minor in Mathematics
