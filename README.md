@@ -24,7 +24,7 @@
 
 
 ## Contact
-- [LinkedIn](https://www.linkedin.com/in/darla-poling)
+- [LinkedIn](https://www.linkedin.com/in/dh-poling)
 
 ## Resources Used
 [Streak Stats](https://streak-stats.demolab.com/demo/)  
