@@ -1,4 +1,4 @@
-# Hi, I'm Darla!
+# Hi, I'm D.H. Poling!
 [![My Skills](https://skillicons.dev/icons?i=r,py,matlab,java,latex,azure,git,github)](https://skillicons.dev)
   
 [![GitHub Streak](https://streak-stats.demolab.com?user=dh-poling)](https://git.io/streak-stats)
